@@ -1,0 +1,109 @@
+[gd_scene format=4 uid="uid://b4jscictbg2mq"]
+
+[ext_resource type="Script" uid="uid://bmgoceprc27o8" path="res://level_2.gd" id="1_0s5r2"]
+[ext_resource type="Texture2D" uid="uid://c3dpuvn833bwx" path="res://New Piskel-22.png" id="1_xdadj"]
+[ext_resource type="Texture2D" uid="uid://rncgydd0rgea" path="res://New Piskel-24.png" id="2_1y8me"]
+[ext_resource type="Texture2D" uid="uid://c7sugll6ahek5" path="res://New Piskel-23.png" id="3_n7ypv"]
+[ext_resource type="Texture2D" uid="uid://b76s2a46jo7v5" path="res://New Piskel-26.png" id="5_7j8ne"]
+[ext_resource type="Texture2D" uid="uid://cefrnpdsmhkae" path="res://New Piskel-25.png" id="6_7dov7"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0s5r2"]
+texture = ExtResource("1_xdadj")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7j8ne"]
+texture = ExtResource("2_1y8me")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7dov7"]
+texture = ExtResource("3_n7ypv")
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_bnh22"]
+sources/0 = SubResource("TileSetAtlasSource_0s5r2")
+sources/1 = SubResource("TileSetAtlasSource_7j8ne")
+sources/4 = SubResource("TileSetAtlasSource_7dov7")
+
+[node name="level_2" type="Node2D" unique_id=1728553926]
+script = ExtResource("1_0s5r2")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1846333068]
+tile_map_data = PackedByteArray("AAAAAAAAAQAAAAAAAAABAAAAAQAAAAAAAAACAAAAAQAAAAAAAAADAAAAAQAAAAAAAAAEAAAAAQAAAAAAAAAFAAAAAQAAAAAAAAAGAAAAAQAAAAAAAAAHAAAAAQAAAAAAAAAIAAAAAQAAAAAAAAAJAAAAAQAAAAAAAAAKAAAAAQAAAAAAAAALAAAAAQAAAAAAAAALAAEAAQAAAAAAAAALAAIAAQAAAAAAAAALAAMAAQAAAAAAAAALAAQAAQAAAAAAAAALAAUAAQAAAAAAAAALAAYAAQAAAAAAAAALAAcAAQAAAAAAAAALAAgAAQAAAAAAAAALAAkAAQAAAAAAAAALAAoAAQAAAAAAAAALAAsAAQAAAAAAAAAAAAsAAQAAAAAAAAABAAsAAQAAAAAAAAACAAsAAQAAAAAAAAADAAsAAQAAAAAAAAAEAAsAAQAAAAAAAAAFAAsAAQAAAAAAAAAGAAsAAQAAAAAAAAAHAAsAAQAAAAAAAAAIAAsAAQAAAAAAAAAJAAsAAQAAAAAAAAAKAAsAAQAAAAAAAAAAAAEAAQAAAAAAAAAAAAIAAQAAAAAAAAAAAAMAAQAAAAAAAAAAAAQAAQAAAAAAAAAAAAUAAQAAAAAAAAAAAAYAAQAAAAAAAAAAAAcAAQAAAAAAAAAAAAgAAQAAAAAAAAAAAAkAAQAAAAAAAAAAAAoAAQAAAAAAAAABAAEAAAAAAAAAAAABAAIAAQAAAAAAAAABAAMAAQAAAAAAAAABAAQAAAAAAAAAAAABAAUAAAAAAAAAAAABAAYAAAAAAAAAAAABAAcAAAAAAAAAAAABAAgAAAAAAAAAAAABAAkAAAAAAAAAAAABAAoAAAAAAAAAAAACAAEAAAAAAAAAAAACAAIAAAAAAAAAAAACAAMAAAAAAAAAAAACAAQAAAAAAAAAAAACAAUAAAAAAAAAAAACAAYAAAAAAAAAAAACAAcAAAAAAAAAAAACAAgAAAAAAAAAAAACAAkAAAAAAAAAAAACAAoAAQAAAAAAAAADAAEAAAAAAAAAAAADAAIAAAAAAAAAAAADAAMAAQAAAAAAAAADAAQAAAAAAAAAAAADAAUAAAAAAAAAAAADAAYAAAAAAAAAAAADAAcAAAAAAAAAAAADAAgAAAAAAAAAAAADAAkAAAAAAAAAAAADAAoAAQAAAAAAAAAEAAEAAAAAAAAAAAAEAAIAAAAAAAAAAAAEAAMAAAAAAAAAAAAEAAQAAQAAAAAAAAAEAAUAAAAAAAAAAAAEAAYAAAAAAAAAAAAEAAcAAAAAAAAAAAAEAAgAAQAAAAAAAAAEAAkAAAAAAAAAAAAEAAoAAAAAAAAAAAAFAAEAAAAAAAAAAAAFAAIAAAAAAAAAAAAFAAMAAQAAAAAAAAAFAAQAAAAAAAAAAAAFAAUAAAAAAAAAAAAFAAYAAAAAAAAAAAAFAAcAAQAAAAAAAAAFAAgAAAAAAAAAAAAFAAkAAAAAAAAAAAAFAAoAAAAAAAAAAAAGAAEAAAAAAAAAAAAGAAIAAAAAAAAAAAAGAAMAAQAAAAAAAAAGAAQAAAAAAAAAAAAGAAUAAAAAAAAAAAAGAAYAAAAAAAAAAAAGAAcAAQAAAAAAAAAGAAgAAAAAAAAAAAAGAAkAAAAAAAAAAAAGAAoAAQAAAAAAAAAHAAEAAAAAAAAAAAAHAAIAAAAAAAAAAAAHAAMAAAAAAAAAAAAHAAQAAAAAAAAAAAAHAAUAAAAAAAAAAAAHAAYAAAAAAAAAAAAHAAcAAAAAAAAAAAAHAAgAAAAAAAAAAAAHAAkAAAAAAAAAAAAHAAoAAAAAAAAAAAAIAAEAAAAAAAAAAAAIAAIAAAAAAAAAAAAIAAMAAAAAAAAAAAAIAAQAAQAAAAAAAAAIAAUAAAAAAAAAAAAIAAYAAAAAAAAAAAAIAAcAAAAAAAAAAAAIAAgAAAAAAAAAAAAIAAkAAAAAAAAAAAAIAAoAAAAAAAAAAAAJAAEAAAAAAAAAAAAJAAIAAAAAAAAAAAAJAAMAAAAAAAAAAAAJAAQAAAAAAAAAAAAJAAUAAAAAAAAAAAAJAAYAAQAAAAAAAAAJAAcAAAAAAAAAAAAJAAgAAAAAAAAAAAAJAAkAAAAAAAAAAAAJAAoAAAAAAAAAAAAKAAEAAAAAAAAAAAAKAAIAAQAAAAAAAAAKAAMAAAAAAAAAAAAKAAQAAAAAAAAAAAAKAAUAAAAAAAAAAAAKAAYAAAAAAAAAAAAKAAcAAAAAAAAAAAAKAAgAAAAAAAAAAAAKAAkAAAAAAAAAAAAKAAoAAAAAAAAAAAA=")
+tile_set = SubResource("TileSet_bnh22")
+
+[node name="NewPiskel26" type="Sprite2D" parent="." unique_id=1021504231]
+position = Vector2(24, 168)
+texture = ExtResource("5_7j8ne")
+
+[node name="NewPiskel25" type="Sprite2D" parent="." unique_id=2132808808]
+position = Vector2(168, 24)
+texture = ExtResource("6_7dov7")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=211496610]
+position = Vector2(96, 96)
+zoom = Vector2(3, 3)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2032085212]
+
+[node name="Panel" type="Panel" parent="CanvasLayer" unique_id=510262874]
+visible = false
+offset_left = 334.0
+offset_top = 121.0
+offset_right = 822.0
+offset_bottom = 531.0
+
+[node name="Button" type="Button" parent="CanvasLayer/Panel" unique_id=1250097766]
+layout_mode = 0
+offset_left = 132.0
+offset_top = 174.0
+offset_right = 353.0
+offset_bottom = 248.0
+text = "NEXT LEVEL"
+
+[node name="Button2" type="Button" parent="CanvasLayer/Panel" unique_id=996054966]
+layout_mode = 0
+offset_left = 134.0
+offset_top = 300.0
+offset_right = 355.0
+offset_bottom = 374.0
+text = "PLAY AGAIN"
+
+[node name="Label" type="Label" parent="CanvasLayer/Panel" unique_id=1303494433]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 35.0
+offset_right = 400.0
+offset_bottom = 131.0
+theme_override_font_sizes/font_size = 70
+text = "YOU WIN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="restart" type="Button" parent="CanvasLayer" unique_id=1569839187]
+offset_left = 957.0
+offset_top = 1.0
+offset_right = 1152.0
+offset_bottom = 111.0
+theme_override_font_sizes/font_size = 40
+text = "RESTART"
+
+[node name="label" type="Label" parent="CanvasLayer" unique_id=1882826053]
+offset_left = 492.0
+offset_top = -7.0
+offset_right = 692.0
+offset_bottom = 43.0
+theme_override_font_sizes/font_size = 32
+text = "MOVES: 0 "
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button3" type="Button" parent="CanvasLayer" unique_id=105243776]
+offset_right = 209.0
+offset_bottom = 136.0
+theme_override_font_sizes/font_size = 30
+text = "MAIN MENU"
+
+[connection signal="pressed" from="CanvasLayer/Panel/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/Panel/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="CanvasLayer/restart" to="." method="_on_restart_pressed"]
+[connection signal="pressed" from="CanvasLayer/Button3" to="." method="_on_button_3_pressed"]

@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://nbrqm6562ilc"]
+
+[ext_resource type="Script" uid="uid://r7cs33j6b0u1" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://c7sugll6ahek5" path="res://New Piskel-23.png" id="1_ig7tw"]
+
+[node name="main" type="Control" unique_id=1408941315]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0xm2m")
+
+[node name="NewPiskel23" type="Sprite2D" parent="." unique_id=1279901518]
+position = Vector2(571, 323)
+scale = Vector2(72.25, 40.625)
+texture = ExtResource("1_ig7tw")
+
+[node name="Label" type="Label" parent="." unique_id=1666628816]
+layout_mode = 0
+offset_left = 152.0
+offset_top = 48.0
+offset_right = 927.0
+offset_bottom = 253.0
+theme_override_colors/font_color = Color(0, 0, 1, 1)
+theme_override_font_sizes/font_size = 150
+text = "SLIME LIVE"
+
+[node name="Button" type="Button" parent="." unique_id=151339495]
+layout_mode = 0
+offset_left = 322.0
+offset_top = 274.0
+offset_right = 744.0
+offset_bottom = 405.0
+theme_override_font_sizes/font_size = 40
+text = "PLAY"
+
+[node name="Button2" type="Button" parent="." unique_id=1355019800]
+layout_mode = 0
+offset_left = 319.0
+offset_top = 442.0
+offset_right = 741.0
+offset_bottom = 575.0
+theme_override_font_sizes/font_size = 40
+text = "SELECT LEVEL"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

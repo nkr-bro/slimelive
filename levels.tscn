@@ -1,0 +1,132 @@
+[gd_scene format=3 uid="uid://x4brbixertxh"]
+
+[ext_resource type="Script" uid="uid://dlnvqxlmde06m" path="res://levels.gd" id="1_5k54k"]
+[ext_resource type="Texture2D" uid="uid://c3dpuvn833bwx" path="res://New Piskel-22.png" id="1_48rmr"]
+
+[node name="levels" type="Control" unique_id=1305516494]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5k54k")
+
+[node name="NewPiskel22" type="Sprite2D" parent="." unique_id=1823906205]
+position = Vector2(573.5, 326)
+scale = Vector2(71.4375, 41.375)
+texture = ExtResource("1_48rmr")
+
+[node name="Panel" type="Panel" parent="." unique_id=1863811944]
+layout_mode = 0
+offset_left = 39.0
+offset_top = 191.0
+offset_right = 1079.0
+offset_bottom = 600.0
+
+[node name="Button" type="Button" parent="Panel" unique_id=1633333603]
+layout_mode = 0
+offset_right = 320.0
+offset_bottom = 126.0
+theme_override_font_sizes/font_size = 40
+text = "LEVEL 1"
+
+[node name="Button2" type="Button" parent="Panel" unique_id=1632974782]
+layout_mode = 0
+offset_left = 360.0
+offset_top = 1.0
+offset_right = 680.0
+offset_bottom = 127.0
+theme_override_font_sizes/font_size = 40
+text = "LEVEL 2"
+
+[node name="Button5" type="Button" parent="Panel" unique_id=2074126016]
+layout_mode = 0
+offset_left = 361.0
+offset_top = 150.0
+offset_right = 681.0
+offset_bottom = 276.0
+theme_override_font_sizes/font_size = 40
+text = "LEVEL 5"
+
+[node name="Button6" type="Button" parent="Panel" unique_id=271019760]
+layout_mode = 0
+offset_left = 359.0
+offset_top = 280.0
+offset_right = 679.0
+offset_bottom = 406.0
+theme_override_font_sizes/font_size = 40
+text = "LEVEL 8"
+
+[node name="Button7" type="Button" parent="Panel" unique_id=1795871159]
+layout_mode = 0
+offset_left = 720.0
+offset_top = 2.0
+offset_right = 1040.0
+offset_bottom = 128.0
+theme_override_font_sizes/font_size = 40
+text = "LEVEL 3"
+
+[node name="Button8" type="Button" parent="Panel" unique_id=1580037898]
+layout_mode = 0
+offset_left = 720.0
+offset_top = 142.0
+offset_right = 1040.0
+offset_bottom = 268.0
+theme_override_font_sizes/font_size = 40
+text = "LEVEL 6"
+
+[node name="Button9" type="Button" parent="Panel" unique_id=71526229]
+layout_mode = 0
+offset_left = 724.0
+offset_top = 281.0
+offset_right = 1044.0
+offset_bottom = 407.0
+theme_override_font_sizes/font_size = 40
+text = "LEVEL 9"
+
+[node name="Button3" type="Button" parent="Panel" unique_id=2073476680]
+layout_mode = 0
+offset_top = 148.0
+offset_right = 320.0
+offset_bottom = 274.0
+theme_override_font_sizes/font_size = 40
+text = "LEVEL 4"
+
+[node name="Button4" type="Button" parent="Panel" unique_id=812775195]
+layout_mode = 0
+offset_top = 280.0
+offset_right = 320.0
+offset_bottom = 406.0
+theme_override_font_sizes/font_size = 40
+text = "LEVEL 7"
+
+[node name="back" type="Button" parent="." unique_id=830040713]
+layout_mode = 0
+offset_right = 196.0
+offset_bottom = 75.0
+theme_override_font_sizes/font_size = 40
+text = "BACK"
+
+[node name="Label" type="Label" parent="." unique_id=331114001]
+layout_mode = 0
+offset_left = 258.0
+offset_top = 35.0
+offset_right = 842.0
+offset_bottom = 153.0
+theme_override_colors/font_color = Color(0, 0, 1, 1)
+theme_override_font_sizes/font_size = 60
+text = "CHOSE E LEVEL"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Panel/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Panel/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Panel/Button5" to="." method="_on_button_5_pressed"]
+[connection signal="pressed" from="Panel/Button6" to="." method="_on_button_6_pressed"]
+[connection signal="pressed" from="Panel/Button7" to="." method="_on_button_7_pressed"]
+[connection signal="pressed" from="Panel/Button8" to="." method="_on_button_8_pressed"]
+[connection signal="pressed" from="Panel/Button9" to="." method="_on_button_9_pressed"]
+[connection signal="pressed" from="Panel/Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="Panel/Button4" to="." method="_on_button_4_pressed"]
+[connection signal="pressed" from="back" to="." method="_on_back_pressed"]
